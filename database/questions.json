@@ -59,8 +59,8 @@
       "options": ["January", "February", "March", "April"],
       "answer": 2,
       "hints": [
-        "The month only has 28 or 29 days."
-        "It's the second month of the year.",
+        "The month only has 28 or 29 days.",
+        "It's the second month of the year."
       ]
     },
     {
@@ -158,8 +158,8 @@
       "options": ["Shark", "Octopus", "Dolphin", "Seal"],
       "answer": 2,
       "hints": [
-        "It is known for being very intelligent."
-        "It has arms.",
+        "It is known for being very intelligent.",
+        "It has arms."
       ]
     },
     {
@@ -305,7 +305,7 @@
       "options": ["Eiffel Tower", "Big Ben", "Liberty Tower", "Royal Clock"],
       "answer": 2,
       "hints": [
-        "It is attached to the Houses of Parliament."
+        "It is attached to the Houses of Parliament.",
         "The towers is named after it's builder Benjamin."
       ]
     },
@@ -593,8 +593,8 @@
       "options": ["K2", "Mount Everest", "Kangchenjunga", "Mont Blanc"],
       "answer": 2,
       "hints": [
-        "It has a height of8,800 meters."
-        "The mountain is located in the Himalayas.",
+        "It has a height of8,800 meters.",
+        "The mountain is located in the Himalayas."
       ]
     },
     {
@@ -620,8 +620,8 @@
       "options": ["Heart", "Liver", "Skin", "Lungs"],
       "answer": 3,
       "hints": [
-        "It covers your whole body."
-        "It protects you from the outside world.",
+        "It covers your whole body.",
+        "It protects you from the outside world."
       ]
     },
     {
@@ -629,8 +629,8 @@
       "options": ["Euro", "Krona", "Dollar", "Zloty"],
       "answer": 4,
       "hints": [
-        "Its name means 'golden' in Polish."
-        "Poland is the only country using this currency.",
+        "Its name means 'golden' in Polish.",
+        "Poland is the only country using this currency."
       ]
     },
     {
@@ -776,7 +776,7 @@
         "It is associated with rebirth and renewal.",
         "Its symbol is a rabbit delivering eggs."
       ]
-    }
+    },
     {
       "question": "Which country invented paper?",
       "options": ["Egypt", "Greece", "India", "China"],
@@ -800,7 +800,7 @@
       "options": ["World War I", "World War II", "Cold War", "Crimean War"],
       "answer": 1,
       "hints": [
-        "It was known as the 'Great War' before a second one happened."
+        "It was known as the 'Great War' before a second one happened.",
         "It ended in 1918."
       ]
     },
@@ -935,8 +935,8 @@
       "options": ["Euro", "Pound Sterling", "Dollar", "Franc"],
       "answer": 2,
       "hints": [
-        "It is one of the oldest currencies still in use."
-        "Its symbol is £.",
+        "It is one of the oldest currencies still in use.",
+        "Its symbol is £."
       ]
     },
     {
@@ -1025,7 +1025,7 @@
       "options": ["Tennis", "Badminton", "Squash", "Pickleball"],
       "answer": 2,
       "hints": [
-        "Lin Dan is considered the greatest of all time in this sports."
+        "Lin Dan is considered the greatest of all time in this sports.",
         "It’s played on a court divided by a high net."
       ]
     },
@@ -1074,7 +1074,7 @@
         "Its location is close to the Vesuvius."
       ]
     }
-  ]
+  ],
 
   "hard": [
     {
@@ -1109,8 +1109,8 @@
       "options": ["Liberalism", "Communism", "Fascism", "Monarchism"],
       "answer": 2,
       "hints": [
-        "It influenced the Soviet Union."
-        "It advocates a classless society.",
+        "It influenced the Soviet Union.",
+        "It advocates a classless society."
       ]
     },
     {
@@ -1316,8 +1316,8 @@
       "options": ["Mozart", "Beethoven", "Haydn", "Schubert"],
       "answer": 2,
       "hints": [
-        "He was german componist."
-        "He is the composer of the 9th Symphony.",
+        "He was german componist.",
+        "He is the composer of the 9th Symphony."
       ]
     },
     {
@@ -1334,7 +1334,7 @@
       "options": ["Thailand", "Vietnam", "Cambodia", "Laos"],
       "answer": 3,
       "hints": [
-        "This country’s flag features a picture of the temple itself.",
+        "This flag features a picture of the temple itself.",
         "The temple was originally built as a Hindu site, later used by Buddhists."
       ]
     },
@@ -1346,13 +1346,6 @@
         "This bone is located in the leg.",
         "It runs from your hip to your knee."
       ]
-    },
-
-
-
-
-
-    
-
+    }   
   ]
 }
